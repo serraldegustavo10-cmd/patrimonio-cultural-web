@@ -1,0 +1,58 @@
+<!doctype html>
+    <html lang="es">
+    <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <title>Conclusión — Diversidad y Patrimonio Cultural</title>
+      <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+
+<header>
+  <div style="display:flex; align-items:center; gap:12px; width:100%; max-width:980px; margin:0 auto;">
+    <div class="brand">Diversidad y Patrimonio Cultural</div>
+    <nav class="nav" style="margin-left:auto;">
+      <a href="index.html">Portada</a>
+      <a href="page1.html">¿Qué es?</a>
+      <a href="page2.html">Diversidad</a>
+      <a href="page3.html">Homogeneización</a>
+      <a href="page4.html">Resistencia</a>
+      <a href="page5.html">Sabías que</a>
+      <a href="page6.html">Mundiales</a>
+      <a href="page7.html">Mexicanos</a>
+      <a href="page8.html">Conclusión</a>
+    </nav>
+  </div>
+</header>
+
+      <main class="container">
+        <div class="card">
+      <h2>Conclusión</h2>
+      <p>La diversidad cultural fortalece la identidad de una nación. Conservar el patrimonio permite mantener viva la historia y memoria colectiva.</p>
+      <p>Propuesta: promover la educación patrimonial, apoyar iniciativas locales y respetar la pluralidad cultural.</p>
+    </div>
+      </main>
+
+<footer class="footer">
+  Serralde Martínez Gustavo Israel · Olvera Ocampo María José · Ruiz Chavarría Dennis · Luna Sánchez Vanesa Aylin · Grupo 454 | Preparatoria No.1
+</footer>
+
+
+<script>
+  const audio = new Audio('audio/ambiental.mp3');
+  audio.loop = true;
+  let playing = false;
+  function toggleAudio(){
+    if(!playing){ audio.play().catch(()=>{}); playing=true; document.getElementById('playBtn').textContent='Pausar música'; }
+    else{ audio.pause(); playing=false; document.getElementById('playBtn').textContent='Reproducir música'; }
+  }
+  window.addEventListener('DOMContentLoaded', ()=>{
+    document.querySelectorAll('.card').forEach((el, i)=>{
+      el.style.opacity=0;
+      setTimeout(()=>{ el.style.transition='opacity 700ms ease'; el.style.opacity=1; }, 150*i);
+    });
+  });
+</script>
+
+    </body>
+    </html>

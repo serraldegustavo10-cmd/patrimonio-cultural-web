@@ -1,0 +1,25 @@
+
+:root{
+  --bg1: #FF7A5A;
+  --bg2: #FFB86B;
+  --bg3: #7CE3E1;
+  --card: #ffffff;
+  --text:#222322;
+}
+*{box-sizing:border-box}
+body{font-family: 'Segoe UI', Roboto, Arial, sans-serif; margin:0; background:linear-gradient(120deg,var(--bg1),var(--bg2),var(--bg3)); background-size: 300% 300%; animation: gradientShift 12s ease infinite; color:var(--text);}
+@keyframes gradientShift{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+header{backdrop-filter:blur(6px); padding:18px 22px; display:flex; align-items:center; justify-content:space-between; gap:12px}
+.brand{font-weight:800; color:white; font-size:20px}
+.nav a{color:rgba(255,255,255,0.95); text-decoration:none; margin-left:12px; font-weight:700}
+.container{max-width:980px; margin:24px auto; padding:0 18px}
+.card{background:rgba(255,255,255,0.92); border-radius:12px; padding:18px; box-shadow:0 10px 30px rgba(0,0,0,0.08)}
+.portrait{width:100%; border-radius:10px; margin-top:12px; display:block}
+h1,h2{margin:6px 0}
+.footer{font-size:14px; color:#2b2b2b; text-align:center; padding:18px 0}
+.play-btn{background:linear-gradient(90deg,#ffb86b,#ff7a5a); border:none; padding:8px 12px; border-radius:10px; color:white; font-weight:700; cursor:pointer}
+@media(max-width:800px){ .nav{display:none} }
